@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golden Boot Derby</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0f172a; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: system-ui, sans-serif; }
+  #game { display: block; background: #2e9e4f; touch-action: none; }
+  #status { color: #e2e8f0; font-size: 15px; padding: 8px 12px 0; text-align: center; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="status">Golden Boot Derby</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
